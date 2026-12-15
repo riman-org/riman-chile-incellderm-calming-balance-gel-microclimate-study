@@ -856,5 +856,9 @@
       ],
       "conclusion": "Le Gel Apaisant Équilibrant INCELLDERM démontre des performances techniques robustes au Chili, notamment en ce qui concerne la vitesse d'absorption et la compatibilité avec les microclimats à forte humidité. Avec une note Top-2-Box de 96.0% pour une application sans résidu, il répond efficacement aux besoins pratiques des consommateurs dans des environnements intenses en UV. Cependant, le succès commercial est actuellement entravé par une faible notoriété de la marque et une sensibilité au prix parmi les démographies à revenus moyens. L'impératif stratégique pour RIMAN Skincare est de réorienter les efforts de marketing vers un storytelling basé sur les preuves, soulignant la supériorité clinique du complexe AH à 8 couches et du mélange de Centella Asiatica. En renforçant les partenariats B2B avec les cliniques esthétiques et en générant des avis authentiques d'utilisateurs locaux, la marque peut élever son NPS de la neutralité passive au plaidoyer actif, assurant ainsi une position sur le marché compétitif des dermocosmétiques latino-américains."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
