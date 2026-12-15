@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-incellderm-calming-balance-gel-microclimate-study
+Description (314/350 chars): RIMAN Skincare & INCELLDERM Calming Balance Gel (Chile): Microclimate Humidity Adaptation & 12-Hour Barrier Retention of INCELLDERM Calming Balance Gel in Chile... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-incellderm-calming-balance-gel-microclimate-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-incellderm-calming-balance-gel-microclimate-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-incellderm-calming-balance-gel-microclimate-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-incellderm-calming-balance-gel-microclimate-study/
